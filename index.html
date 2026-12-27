@@ -1,0 +1,744 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#F4F2ED">
+  <!-- TODO: 替换 01｜姓名、描述、站点地址与结构化数据 -->
+  <title data-i18n="meta.title">王靖 · AI 产品经理</title>
+  <meta name="description" content="王靖，现居北京的 AI 产品经理。主导家装 AI 客服和 AIGC 工具的产品设计，参与语音识别与大模型问答评测。查看项目流程、产品判断与独立开发的 Agent 质检工具。" data-i18n-attr="content:meta.description">
+  <link rel="canonical" href="https://xiu35909-arch.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://xiu35909-arch.github.io/">
+  <meta property="og:title" content="王靖 · AI 产品经理" data-i18n-attr="content:meta.title">
+  <meta property="og:description" content="从语音识别评测到家装 AI 客服与 AIGC 工具，王靖的产品实践与独立项目。" data-i18n-attr="content:meta.social">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="王靖 · AI 产品经理" data-i18n-attr="content:meta.title">
+  <meta name="twitter:description" content="从语音识别评测到家装 AI 客服与 AIGC 工具，王靖的产品实践与独立项目。" data-i18n-attr="content:meta.social">
+  <script type="application/ld+json">
+    {
+      "@context":"https://schema.org", "@type":"Person", "name":"王靖", "alternateName":"Wang Jing",
+      "jobTitle":"AI Product Manager", "url":"https://xiu35909-arch.github.io/",
+      "email":"xiu35909@gmail.com",
+      "sameAs":["https://github.com/xiu35909-arch"]
+    }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script defer src="assets/js/main.js"></script>
+  <link id="fonts" rel="stylesheet" media="print" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+  <script>
+    (() => {
+      const root = document.documentElement;
+      root.classList.add('js');
+      let lang = /^zh/i.test(navigator.language) ? 'zh' : 'en';
+      try {
+        const saved = localStorage.getItem('site-lang');
+        if (saved === 'zh' || saved === 'en') lang = saved;
+      } catch {}
+      root.lang = lang === 'zh' ? 'zh-CN' : 'en';
+      if (lang === 'en') root.classList.add('translating');
+      document.addEventListener('DOMContentLoaded', () => {
+        root.classList.remove('translating');
+        if (!root.classList.contains('ready')) {
+          root.classList.remove('js');
+          root.lang = 'zh-CN';
+        }
+      });
+      const fonts = document.getElementById('fonts');
+      if (fonts.sheet) fonts.media = 'all';
+      else fonts.addEventListener('load', () => { fonts.media = 'all'; }, {once:true});
+    })();
+  </script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main"><span data-i18n="skip">跳到正文</span></a>
+  <svg class="grain" width="100%" height="100%" aria-hidden="true">
+    <defs>
+      <filter id="noise" x="0" y="0" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" stitchTiles="stitch"/>
+        <feColorMatrix type="saturate" values="0"/>
+      </filter>
+      <pattern id="paper" width="160" height="160" patternUnits="userSpaceOnUse">
+        <rect width="160" height="160" filter="url(#noise)"/>
+      </pattern>
+      <symbol id="info" viewBox="0 0 20 20">
+        <circle cx="10" cy="10" r="8"/><path d="M10 9v5m0-8v.3"/>
+      </symbol>
+    </defs>
+    <rect width="100%" height="100%" fill="url(#paper)"/>
+  </svg>
+  <header class="header">
+    <!-- TODO: 替换 02｜字标、导航简历与移动菜单链接 -->
+    <div class="wrap bar">
+      <a class="wordmark" href="#top" aria-label="王靖，回到顶部" data-i18n-attr="aria-label:home"><span data-i18n="name">王靖</span><sup>/ AI PM</sup></a>
+      <nav class="nav" id="nav" aria-label="网站导航" data-i18n-attr="aria-label:nav.label">
+        <a href="#about"><span data-i18n="nav.about">关于</span></a>
+        <a href="#experience"><span data-i18n="nav.exp">经历</span></a>
+        <a href="#work"><span data-i18n="nav.work">项目</span></a>
+        <a href="#capabilities"><span data-i18n="nav.cap">能力</span></a>
+        <a href="#contact"><span data-i18n="nav.contact">联系</span></a>
+        <div class="mobile-links">
+          <a href="mailto:xiu35909@gmail.com">xiu35909@gmail.com</a>
+          <a href="https://github.com/xiu35909-arch" target="_blank" rel="noopener">GitHub · @xiu35909-arch ↗</a>
+          <a href="#independent"><span data-i18n="nav.indie">独立开发</span> ↓</a>
+        </div>
+      </nav>
+      <div class="tools">
+        <div class="languages" role="group" aria-label="切换语言" data-i18n-attr="aria-label:langs">
+          <button lang="zh-CN" data-lang="zh" aria-pressed="true" aria-label="中文">中</button>
+          <span aria-hidden="true">/</span>
+          <button lang="en" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+        </div>
+        <button class="resume text-link"><span data-i18n="resume.short">简历</span> <span class="arrow" aria-hidden="true">↗</span></button>
+        <button class="menu-toggle" aria-controls="nav" aria-expanded="false" aria-label="展开菜单" data-i18n-attr="aria-label:menu">
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 9h18M3 15h18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="progress" aria-hidden="true"></div>
+  </header>
+  <main id="main">
+    <!-- TODO: 替换 03｜状态、三行定位、姓名、简介、简历、邮箱、规格表与滚动关键词 -->
+    <section class="hero wrap" aria-labelledby="headline">
+      <div class="hero-main grid">
+        <div class="hero-title">
+          <p class="status mono"><i class="dot pulse"></i><span data-i18n="status">AI 产品经理 · 独立开发者</span><span class="divider"></span><span data-i18n="city">北京，UTC+8</span></p>
+          <h1 id="headline" data-reveal="lines" aria-label="把模型的能力，变成用户愿意用的产品。" data-i18n-attr="aria-label:meta.pitch">
+            <span class="line"><span class="line__inner"><span data-i18n="hero.line1">把模型的能力，</span></span></span>
+            <span class="line"><span class="line__inner"><span data-i18n="hero.line2">变成用户愿意用的</span></span></span>
+            <span class="line"><span class="line__inner"><span data-i18n="hero.line3">产品。</span><em class="serif" lang="en">actually use.</em></span></span>
+          </h1>
+        </div>
+        <figure class="field" aria-hidden="true">
+          <canvas width="440" height="440" aria-hidden="true"></canvas>
+          <figcaption class="mono"><span>Fig. 00</span><span>Signal field</span></figcaption>
+        </figure>
+        <div class="hero-info">
+          <div class="intro">
+            <p class="byline"><span data-i18n="hero.name">王靖 Wang Jing</span> <span>—</span> <span data-i18n="role">AI 产品经理</span></p>
+            <p><span data-i18n="hero.bio">主导家装 AI 客服与 AIGC 产品设计。</span><br><span data-i18n="hero.belief">从通导保障起步，做过语音识别与问答评测。</span></p>
+          </div>
+          <div class="actions">
+            <a class="button primary" href="#work"><span data-i18n="hero.cta">查看项目</span> <span class="arrow" aria-hidden="true">↓</span></a>
+            <button class="button secondary resume"><span data-i18n="resume">下载简历</span> <span class="arrow" aria-hidden="true">↗</span></button>
+            <a class="copy-link" data-copy href="mailto:xiu35909@gmail.com"><span data-i18n="copy">复制邮箱</span></a>
+          </div>
+        </div>
+      </div>
+      <dl class="specs quarters">
+        <div><dt class="mono">Focus</dt><dd><span data-i18n="hero.focus">家装 AI 客服 · AIGC</span></dd></div>
+        <div><dt class="mono">Background</dt><dd><span data-i18n="hero.background">无线电通讯与导航</span></dd></div>
+        <div><dt class="mono">Current</dt><dd><span data-i18n="hero.now">Agent 评测与开发工具</span></dd></div>
+        <div><dt class="mono">GitHub</dt><dd><a class="spec-link" href="https://github.com/xiu35909-arch" target="_blank" rel="noopener">@xiu35909-arch <span class="arrow" aria-hidden="true">↗</span></a></dd></div>
+      </dl>
+      <div class="hero-foot">
+        <a class="scroll mono" href="#about" aria-label="向下浏览关于我" data-i18n-attr="aria-label:scroll">Scroll</a>
+      </div>
+    </section>
+    <div class="ticker" aria-hidden="true">
+      <div class="track">
+        <div class="keywords mono">
+          <span><span data-i18n="tick.llm">大模型应用</span></span><span><span data-i18n="tick.agent">客服对话设计</span></span><span>RAG</span>
+          <span><span data-i18n="tick.eval">模型评测</span></span><span>Prompt Engineering</span><span><span data-i18n="tick.mm">语音识别</span></span>
+          <span>AIGC</span><span><span data-i18n="tick.data">训练数据</span></span><span><span data-i18n="tick.user">知识库</span></span>
+          <span><span data-i18n="tick.cost">人工接管</span></span>
+        </div>
+      </div>
+    </div>
+
+    <section class="block" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <!-- TODO: 替换 04｜头像首字母、工作宣言、当前项目、研究与原则 -->
+        <div class="grid section-head" data-reveal>
+          <p class="index mono"><i class="dot"></i>01 — About</p>
+          <div>
+            <h2 id="about-title"><span data-i18n="about.title">怎么判断 AI 真的能用？</span></h2>
+            <p class="dek"><span data-i18n="about.dek">从无线电语音识别，到家装售前咨询。</span></p>
+          </div>
+        </div>
+        <div class="grid manifesto" data-reveal>
+          <span class="initials" aria-hidden="true">WJ</span>
+          <div>
+            <p><span data-i18n="about.a">做语音识别评测时，我发现一段话里哪怕只听错一个数字，整条指令的意思也可能变了。所以除了词错率，我还会看</span><span class="underline"><span data-i18n="about.b">关键指令召回率</span></span><span data-i18n="about.c">。</span></p>
+            <p><span data-i18n="about.d">后来做家装客服，我也会先找出最容易出错的一步。业主问“装修要多少钱”，哪些信息还没问清？哪些问题可以直接答，哪些该交给顾问？我把这些判断画进流程图，和一线同事逐项核对。</span></p>
+          </div>
+        </div>
+        <!-- TODO: 替换 05｜四项指标、单位、可见口径和详细说明 -->
+        <dl class="metrics quarters rule">
+          <div data-reveal>
+            <dt><span class="mono">Field experience</span><span data-i18n="m0.label">年通导保障经验</span></dt>
+            <dd class="value"><span data-count>5</span><small>+</small></dd>
+            <dd class="scope">
+              <button aria-describedby="detail-0" aria-label="通导保障年限的统计口径" data-i18n-attr="aria-label:m0.info">
+                <svg class="icon" aria-hidden="true"><use href="#info"/></svg><span data-i18n="m0.scope">2019.12 – 2025.09 · 海军航空兵</span>
+              </button>
+              <span role="tooltip" id="detail-0"><span data-i18n="m0.detail">按无线电通讯与导航岗位的任职时间计算，工作包括设备保障、校验与排故。</span></span>
+            </dd>
+          </div>
+          <div data-reveal>
+            <dt><span class="mono">Product lines</span><span data-i18n="m1.label">家装 AI 产品线</span></dt>
+            <dd class="value"><span data-count>02</span></dd>
+            <dd class="scope">
+              <button aria-describedby="detail-1" aria-label="家装 AI 产品线的统计口径" data-i18n-attr="aria-label:m1.info">
+                <svg class="icon" aria-hidden="true"><use href="#info"/></svg><span data-i18n="m1.scope">浙江恒彩科技 · 客服与 AIGC</span>
+              </button>
+              <span role="tooltip" id="detail-1"><span data-i18n="m1.detail">家装售前 AI 客服与 AIGC 内容工具各计一条产品线，按职责范围统计。</span></span>
+            </dd>
+          </div>
+          <div data-reveal>
+            <dt><span class="mono">Data preparation</span><span data-i18n="m2.label">语音样本处理环节</span></dt>
+            <dd class="value"><span data-count>03</span></dd>
+            <dd class="scope">
+              <button aria-describedby="detail-2" aria-label="语音样本处理环节的统计口径" data-i18n-attr="aria-label:m2.info">
+                <svg class="icon" aria-hidden="true"><use href="#info"/></svg><span data-i18n="m2.scope">切分清洗 · 转写归一 · 专家复核</span>
+              </button>
+              <span role="tooltip" id="detail-2"><span data-i18n="m2.detail">先切分并清洗音频，再统一转写规则，最后由专家复核。训练样本与独立测试集分开维护。</span></span>
+            </dd>
+          </div>
+          <div data-reveal>
+            <dt><span class="mono">Independent work</span><span data-i18n="m3.label">独立开发方向</span></dt>
+            <dd class="value"><span data-count>04</span></dd>
+            <dd class="scope">
+              <button aria-describedby="detail-3" aria-label="独立开发方向的统计口径" data-i18n-attr="aria-label:m3.info">
+                <svg class="icon" aria-hidden="true"><use href="#info"/></svg><span data-i18n="m3.scope">内容生成 · 游戏 · 产品工具 · 评测</span>
+              </button>
+              <span role="tooltip" id="detail-3"><span data-i18n="m3.detail">探索 AIGC、AI 游戏、AI 产品工作台和 Agent 评测工作台。这里统计探索方向，公开作品见下方 GitHub 项目。</span></span>
+            </dd>
+          </div>
+        </dl>
+        <div class="methods">
+          <div data-reveal>
+            <h3 class="mono"><span data-i18n="about.now">Now / 当前专注</span></h3>
+            <p><span data-i18n="now.make">独立开发短片与海报创作工具 Xiu Studio。</span></p>
+            <p><span data-i18n="now.study">用知错 Errata 找到 Agent 出错的步骤，验证修正效果。</span></p>
+          </div>
+          <div data-reveal>
+            <h3 class="mono"><span data-i18n="about.how">How I work / 工作方式</span></h3>
+            <ol class="ordered">
+              <li><span data-i18n="how1">跟一线同事走一遍真实流程。</span></li>
+              <li><span data-i18n="how2">把最容易出错的情况写成测试题。</span></li>
+              <li><span data-i18n="how3">说清楚模型该在哪一步交给人。</span></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TODO: 替换 06｜倒序任职经历、日期、职责与关键词 -->
+    <section id="experience" class="block" aria-labelledby="experience-title">
+      <div class="wrap grid">
+        <div class="exp-head">
+          <div data-reveal>
+            <p class="index mono"><i class="dot"></i>02 — Experience</p>
+            <h2 id="experience-title"><span data-i18n="exp.title">工作经历。</span></h2>
+            <p class="dek"><span data-i18n="exp.dek">从通导保障到家装 AI 产品。</span></p>
+          </div>
+        </div>
+        <div class="jobs">
+          <article class="job rule" data-reveal>
+            <div class="date mono">2025.11 – 2026.12</div>
+            <div>
+              <h3><span data-i18n="role">AI 产品经理</span></h3>
+              <p class="company"><span data-i18n="job1.company">浙江恒彩科技 · 杭州</span></p>
+              <ul>
+                <li><span data-i18n="job1.a">主导家装 AI 客服与 AIGC 两条产品线。跟一线团队梳理重复咨询和客户流失环节，明确适合大模型处理的任务，编写 PRD、业务流程图和评测验收标准。</span></li>
+                <li><span data-i18n="job1.b">设计售前对话流程和知识库，衔接需求收集、常见问题解答与人工转接，保留业主已确认的需求。</span></li>
+                <li><span data-i18n="job1.c">为内容生成和装修方案展示设计提示词工作流与交互原型，协同研发和业务团队推进 Demo，根据一线反馈与数据复盘调整方案。</span></li>
+              </ul>
+              <p class="mono">Conversational AI / AIGC / PRD / Evaluation</p>
+            </div>
+          </article>
+          <article class="job rule" data-reveal>
+            <div class="date mono">2019.12 – 2025.09</div>
+            <div>
+              <h3><span data-i18n="job2.role">无线电通讯与导航 · AI 数据与评测</span></h3>
+              <p class="company"><span data-i18n="job2.company">中国人民解放军海军航空兵</span></p>
+              <ul>
+                <li><span data-i18n="job2.a">负责通讯与导航设备的日常运行保障、参数校验和故障排查，任职期间保持零事故记录。</span></li>
+                <li><span data-i18n="job2.b">牵头制定 Whisper 语音识别微调数据规范。整理专业词表和复诵错误等难例，构建 LoRA 微调样本集与独立测试集，跟踪词错率（WER）与关键指令召回率。</span></li>
+                <li><span data-i18n="job2.c">将维护手册和排故记录整理成大模型监督微调（SFT）问答对，为证据不足的情况设计拒答和转人工样本。与业务骨干共建评测集，结合检索增强生成（RAG）核对排故回答的依据。</span></li>
+              </ul>
+              <p class="mono">Whisper / ASR / SFT / LoRA / RAG / WER</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="section--dark block" aria-labelledby="work-title">
+      <div class="wrap">
+        <div class="section-head grid" data-reveal>
+          <p class="index mono"><i class="dot"></i>03 — Selected work</p>
+          <div>
+            <h2 id="work-title"><em class="serif">Selected</em> Work</h2>
+            <p class="dek"><span data-i18n="work.dek">两条家装产品线，以及我独立开发的创作与评测工具。</span></p>
+            <div class="work-links">
+              <a href="#support"><span class="mono">01</span> <span data-i18n="work.service">智能客服</span></a>
+              <a href="#aigc"><span class="mono">02</span> AIGC</a>
+              <a href="#independent"><span class="mono">03</span> <span data-i18n="work.indie">独立开发</span></a>
+            </div>
+          </div>
+        </div>
+        <!-- TODO: 替换 07｜客服项目定稿后核对模块、流程、验收口径及可公开的成果。 -->
+        <article id="support" class="case grid rule" aria-labelledby="case1">
+          <div class="case-aside">
+            <div data-reveal>
+              <span class="case-no" aria-hidden="true">01</span>
+              <h3 id="case1"><span data-i18n="case.1.title">家装 AI 智能客服系统</span></h3>
+              <p><span data-i18n="case.1.lead">业主问“装修多少钱”，下一句该问什么？</span></p>
+            </div>
+            <div data-reveal>
+              <dl class="meta">
+                <div><dt>Type</dt><dd><span data-i18n="case.1.type">家装售前咨询</span></dd></div>
+                <div><dt>Role</dt><dd><span data-i18n="case.1.role">AI 产品经理</span></dd></div>
+                <div><dt>Company</dt><dd><span data-i18n="case.1.company">浙江恒彩科技</span></dd></div>
+                <div><dt>Timeline</dt><dd class="period">2025.11 – 2026.06</dd></div>
+                <div><dt>Deliverables</dt><dd><span data-i18n="case.1.deliverables">需求文档 · 核心流程图</span></dd></div>
+              </dl>
+              <ul class="tags"><li>Conversational AI</li><li>Knowledge base</li><li>Handoff</li></ul>
+            </div>
+          </div>
+          <div class="case-main">
+            <figure class="architecture panel" data-reveal>
+              <figcaption class="mono">Fig. 01 — <span data-i18n="case.1.diagram">售前咨询与人工转接示意</span></figcaption>
+              <div>
+                <svg class="diagram horizontal" viewBox="0 0 718 245" role="img" aria-label="从业主咨询开始，先澄清需求、查询知识库、拟定答复并核对依据。能确认的直接回答，需要判断的交给顾问。" data-i18n-attr="aria-label:case.1.alt">
+                  <g class="flow">
+                    <path class="draw" pathLength="1" d="M98 95h26m98 0h26m98 0h26m98 0h26m98 0h26"/>
+                    <path d="M-5-4 0 0-5 4" transform="translate(124 95) rotate(0)"/>
+                    <path d="M-5-4 0 0-5 4" transform="translate(248 95) rotate(0)"/>
+                    <path d="M-5-4 0 0-5 4" transform="translate(372 95) rotate(0)"/>
+                    <path d="M-5-4 0 0-5 4" transform="translate(496 95) rotate(0)"/>
+                    <path d="M-5-4 0 0-5 4" transform="translate(620 95) rotate(0)"/>
+                    <path class="handoff" d="M545 124v55"/>
+                    <path class="tip" d="M541 174l4 5 4-5"/>
+                  </g>
+                  <g class="annotations">
+                    <text x="49" y="27" data-i18n="case.1.stage0">01–02 了解需求</text>
+                    <text x="668" y="27" text-anchor="end" data-i18n="case.1.stage1">03–06 解答与转接</text>
+                    <text x="561" y="156" class="warning" data-i18n="case.1.hint">需顾问判断</text>
+                  </g>
+                  <g class="node" transform="translate(0 66)">
+                    <rect width="98" height="58" rx="8"/>
+                    <text x="49" y="20" class="node-no">01</text>
+                    <text x="49" y="41" data-i18n="case.1.node0">业主咨询</text>
+                  </g>
+                  <g class="node" transform="translate(124 66)">
+                    <rect width="98" height="58" rx="8"/>
+                    <text x="49" y="20" class="node-no">02</text>
+                    <text x="49" y="41" data-i18n="case.1.node1">澄清需求</text>
+                  </g>
+                  <g class="node" transform="translate(248 66)">
+                    <rect width="98" height="58" rx="8"/>
+                    <text x="49" y="20" class="node-no">03</text>
+                    <text x="49" y="41" data-i18n="case.1.node2">查知识库</text>
+                  </g>
+                  <g class="node" transform="translate(372 66)">
+                    <rect width="98" height="58" rx="8"/>
+                    <text x="49" y="20" class="node-no">04</text>
+                    <text x="49" y="41" data-i18n="case.1.node3">拟定答复</text>
+                  </g>
+                  <g class="node" transform="translate(496 66)">
+                    <rect width="98" height="58" rx="8"/>
+                    <text x="49" y="20" class="node-no">05</text>
+                    <text x="49" y="41" data-i18n="case.1.node4">核对依据</text>
+                  </g>
+                  <g class="node" transform="translate(620 66)">
+                    <rect width="98" height="58" rx="8"/>
+                    <text x="49" y="20" class="node-no">06</text>
+                    <text x="49" y="41" data-i18n="case.1.node5">回复业主</text>
+                  </g>
+                  <g class="node human" transform="translate(496 179)">
+                    <rect width="98" height="58" rx="8"/>
+                    <text x="49" y="20" class="node-no">REVIEW</text>
+                    <text x="49" y="41" data-i18n="case.1.human">转交顾问</text>
+                  </g>
+                </svg>
+                <svg class="diagram vertical" viewBox="0 0 330 273" role="img" aria-label="从业主咨询开始，先澄清需求、查询知识库、拟定答复并核对依据。能确认的直接回答，需要判断的交给顾问。" data-i18n-attr="aria-label:case.1.alt">
+                  <g class="flow">
+                    <path class="draw" pathLength="1" d="M98 51h18m98 0h18m49 29v35m-49 29h-18m-116 0H98"/>
+                    <path d="M-5-4 0 0-5 4" transform="translate(116 51) rotate(0)"/>
+                    <path d="M-5-4 0 0-5 4" transform="translate(232 51) rotate(0)"/>
+                    <path d="M-5-4 0 0-5 4" transform="translate(281 115) rotate(90)"/>
+                    <path d="M-5-4 0 0-5 4" transform="translate(214 144) rotate(180)"/>
+                    <path d="M-5-4 0 0-5 4" transform="translate(98 144) rotate(180)"/>
+                    <path class="handoff" d="M165 173v39"/>
+                    <path class="tip" d="M161 207l4 5 4-5"/>
+                  </g>
+                  <g class="annotations">
+                    <text x="0" y="12" data-i18n="case.1.stage0">01–02 了解需求</text>
+                    <text x="329" y="12" text-anchor="end" data-i18n="case.1.stage1">03–06 解答与转接</text>
+                    <text x="177" y="198" class="warning" data-i18n="case.1.hint">需顾问判断</text>
+                  </g>
+                  <g class="node" transform="translate(0 22)">
+                    <rect width="98" height="58" rx="8"/>
+                    <text x="49" y="20" class="node-no">01</text>
+                    <text x="49" y="41" data-i18n="case.1.node0">业主咨询</text>
+                  </g>
+                  <g class="node" transform="translate(116 22)">
+                    <rect width="98" height="58" rx="8"/>
+                    <text x="49" y="20" class="node-no">02</text>
+                    <text x="49" y="41" data-i18n="case.1.node1">澄清需求</text>
+                  </g>
+                  <g class="node" transform="translate(232 22)">
+                    <rect width="98" height="58" rx="8"/>
+                    <text x="49" y="20" class="node-no">03</text>
+                    <text x="49" y="41" data-i18n="case.1.node2">查知识库</text>
+                  </g>
+                  <g class="node" transform="translate(232 115)">
+                    <rect width="98" height="58" rx="8"/>
+                    <text x="49" y="20" class="node-no">04</text>
+                    <text x="49" y="41" data-i18n="case.1.node3">拟定答复</text>
+                  </g>
+                  <g class="node" transform="translate(116 115)">
+                    <rect width="98" height="58" rx="8"/>
+                    <text x="49" y="20" class="node-no">05</text>
+                    <text x="49" y="41" data-i18n="case.1.node4">核对依据</text>
+                  </g>
+                  <g class="node" transform="translate(0 115)">
+                    <rect width="98" height="58" rx="8"/>
+                    <text x="49" y="20" class="node-no">06</text>
+                    <text x="49" y="41" data-i18n="case.1.node5">回复业主</text>
+                  </g>
+                  <g class="node human" transform="translate(116 212)">
+                    <rect width="98" height="58" rx="8"/>
+                    <text x="49" y="20" class="node-no">REVIEW</text>
+                    <text x="49" y="41" data-i18n="case.1.human">转交顾问</text>
+                  </g>
+                </svg>
+              </div>
+            </figure>
+            <div class="story" data-reveal>
+              <h4 class="mono"><span data-i18n="context">Context / 业务问题</span></h4>
+              <p><span data-i18n="case.1.context">业主的需求散在多条消息里，可能先问价格，随后才补充面积和装修范围。人工客服忙于重复答疑，新咨询要等，顾问接手时还可能漏掉前面说过的信息。</span></p>
+            </div>
+            <div class="story rule" data-reveal>
+              <h4 class="mono"><span data-i18n="decisions">Decisions / 产品判断</span></h4>
+              <ol class="decisions">
+                <li><strong><span data-i18n="case.1.decision0">把常见问题和个性化咨询分开。</span></strong><p><span data-i18n="case.1.why0">服务流程等有统一答案的问题，交给知识库处理。涉及具体户型和施工范围时，先了解情况。</span></p></li>
+                <li><strong><span data-i18n="case.1.decision1">沿着对话补齐信息。</span></strong><p><span data-i18n="case.1.why1">业主已经说过面积，就接着问要改造哪些空间。只补问影响判断的信息，避免重复询问。</span></p></li>
+                <li><strong><span data-i18n="case.1.decision2">让顾问接得上话。</span></strong><p><span data-i18n="case.1.why2">把已确认的需求和仍待解决的问题一起交给人工，顾问就知道下一句该从哪里开始。</span></p></li>
+              </ol>
+            </div>
+            <div class="story rule" data-reveal>
+              <h4 class="mono"><span data-i18n="outcome">Evaluation / 建议验收指标</span></h4>
+              <dl class="outcomes">
+                <div class="panel" data-reveal>
+                  <dt><span class="mono">01 / Speed</span><span data-i18n="case.1.metric0">首次有效响应时间</span></dt>
+                  <dd class="measure"><span data-i18n="case.1.method0">从收到咨询到首次解答或有效追问，取会话中位数。</span></dd>
+                </div>
+                <div class="panel" data-reveal>
+                  <dt><span class="mono">02 / Accuracy</span><span data-i18n="case.1.metric1">常见问题回答准确率</span></dt>
+                  <dd class="measure"><span data-i18n="case.1.method1">业务人员判定正确的回答数 ÷ 抽检的常见问题回答总数。</span></dd>
+                </div>
+                <div class="panel" data-reveal>
+                  <dt><span class="mono">03 / Handoff</span><span data-i18n="case.1.metric2">转接信息完整率</span></dt>
+                  <dd class="measure"><span data-i18n="case.1.method2">保留全部已确认需求的转接会话数 ÷ 抽检转接会话数。</span></dd>
+                </div>
+              </dl>
+            </div>
+            <div class="boundary" data-reveal>
+              <h4 class="mono"><span data-i18n="limits">Boundary / 使用边界</span></h4>
+              <p><span data-i18n="case.1.boundary">知识库可以解释服务范围。遇到具体报价或施工承诺，AI 先整理已知条件，再交给顾问确认。复盘时，我会重点检查顾问是否还要重复提问。</span></p>
+            </div>
+          </div>
+        </article>
+        <!-- TODO: 替换 08｜AIGC 项目定稿后核对模块、流程、验收口径及可公开的成果。 -->
+        <article id="aigc" class="case grid rule" aria-labelledby="case2">
+          <div class="case-aside">
+            <div data-reveal>
+              <span class="case-no" aria-hidden="true">02</span>
+              <h3 id="case2"><span data-i18n="case.2.title">AIGC 内容与方案工具</span></h3>
+              <p><span data-i18n="case.2.lead">从装修需求到可用初稿，怎样少改几轮？</span></p>
+            </div>
+            <div data-reveal>
+              <dl class="meta">
+                <div><dt>Type</dt><dd><span data-i18n="case.2.type">内容生成与方案展示</span></dd></div>
+                <div><dt>Role</dt><dd><span data-i18n="case.2.role">AI 产品经理</span></dd></div>
+                <div><dt>Company</dt><dd><span data-i18n="case.2.company">浙江恒彩科技</span></dd></div>
+                <div><dt>Timeline</dt><dd class="period">2026.06 – 2026.12</dd></div>
+                <div><dt>Deliverables</dt><dd><span data-i18n="case.2.deliverables">完整产品需求文档</span></dd></div>
+              </dl>
+              <ul class="tags"><li>AIGC</li><li>Prompt design</li><li>Workflow</li></ul>
+            </div>
+          </div>
+          <div class="case-main">
+            <figure class="architecture panel" data-reveal>
+              <figcaption class="mono">Fig. 02 — <span data-i18n="case.2.diagram">内容生成与人工校对示意</span></figcaption>
+              <div>
+                <svg class="diagram horizontal" viewBox="0 0 718 245" role="img" aria-label="先明确用途和需求，组织提示词，生成初稿，再核对需求。偏离需求时由人修改，确认后用于方案展示。" data-i18n-attr="aria-label:case.2.alt">
+                  <g class="flow">
+                    <path class="draw" pathLength="1" d="M98 95h26m98 0h26m98 0h26m98 0h26m98 0h26"/>
+                    <path d="M-5-4 0 0-5 4" transform="translate(124 95) rotate(0)"/>
+                    <path d="M-5-4 0 0-5 4" transform="translate(248 95) rotate(0)"/>
+                    <path d="M-5-4 0 0-5 4" transform="translate(372 95) rotate(0)"/>
+                    <path d="M-5-4 0 0-5 4" transform="translate(496 95) rotate(0)"/>
+                    <path d="M-5-4 0 0-5 4" transform="translate(620 95) rotate(0)"/>
+                    <path class="handoff" d="M545 124v55"/>
+                    <path class="tip" d="M541 174l4 5 4-5"/>
+                  </g>
+                  <g class="annotations">
+                    <text x="49" y="27" data-i18n="case.2.stage0">01–03 梳理输入</text>
+                    <text x="668" y="27" text-anchor="end" data-i18n="case.2.stage1">04–06 生成与校对</text>
+                    <text x="561" y="156" class="warning" data-i18n="case.2.hint">偏离需求</text>
+                  </g>
+                  <g class="node" transform="translate(0 66)">
+                    <rect width="98" height="58" rx="8"/>
+                    <text x="49" y="20" class="node-no">01</text>
+                    <text x="49" y="41" data-i18n="case.2.node0">选择用途</text>
+                  </g>
+                  <g class="node" transform="translate(124 66)">
+                    <rect width="98" height="58" rx="8"/>
+                    <text x="49" y="20" class="node-no">02</text>
+                    <text x="49" y="41" data-i18n="case.2.node1">补充需求</text>
+                  </g>
+                  <g class="node" transform="translate(248 66)">
+                    <rect width="98" height="58" rx="8"/>
+                    <text x="49" y="20" class="node-no">03</text>
+                    <text x="49" y="41" data-i18n="case.2.node2">组织提示词</text>
+                  </g>
+                  <g class="node" transform="translate(372 66)">
+                    <rect width="98" height="58" rx="8"/>
+                    <text x="49" y="20" class="node-no">04</text>
+                    <text x="49" y="41" data-i18n="case.2.node3">生成初稿</text>
+                  </g>
+                  <g class="node" transform="translate(496 66)">
+                    <rect width="98" height="58" rx="8"/>
+                    <text x="49" y="20" class="node-no">05</text>
+                    <text x="49" y="41" data-i18n="case.2.node4">核对需求</text>
+                  </g>
+                  <g class="node" transform="translate(620 66)">
+                    <rect width="98" height="58" rx="8"/>
+                    <text x="49" y="20" class="node-no">06</text>
+                    <text x="49" y="41" data-i18n="case.2.node5">展示方案</text>
+                  </g>
+                  <g class="node human" transform="translate(496 179)">
+                    <rect width="98" height="58" rx="8"/>
+                    <text x="49" y="20" class="node-no">REVIEW</text>
+                    <text x="49" y="41" data-i18n="case.2.human">人工修改</text>
+                  </g>
+                </svg>
+                <svg class="diagram vertical" viewBox="0 0 330 273" role="img" aria-label="先明确用途和需求，组织提示词，生成初稿，再核对需求。偏离需求时由人修改，确认后用于方案展示。" data-i18n-attr="aria-label:case.2.alt">
+                  <g class="flow">
+                    <path class="draw" pathLength="1" d="M98 51h18m98 0h18m49 29v35m-49 29h-18m-116 0H98"/>
+                    <path d="M-5-4 0 0-5 4" transform="translate(116 51) rotate(0)"/>
+                    <path d="M-5-4 0 0-5 4" transform="translate(232 51) rotate(0)"/>
+                    <path d="M-5-4 0 0-5 4" transform="translate(281 115) rotate(90)"/>
+                    <path d="M-5-4 0 0-5 4" transform="translate(214 144) rotate(180)"/>
+                    <path d="M-5-4 0 0-5 4" transform="translate(98 144) rotate(180)"/>
+                    <path class="handoff" d="M165 173v39"/>
+                    <path class="tip" d="M161 207l4 5 4-5"/>
+                  </g>
+                  <g class="annotations">
+                    <text x="0" y="12" data-i18n="case.2.stage0">01–03 梳理输入</text>
+                    <text x="329" y="12" text-anchor="end" data-i18n="case.2.stage1">04–06 生成与校对</text>
+                    <text x="177" y="198" class="warning" data-i18n="case.2.hint">偏离需求</text>
+                  </g>
+                  <g class="node" transform="translate(0 22)">
+                    <rect width="98" height="58" rx="8"/>
+                    <text x="49" y="20" class="node-no">01</text>
+                    <text x="49" y="41" data-i18n="case.2.node0">选择用途</text>
+                  </g>
+                  <g class="node" transform="translate(116 22)">
+                    <rect width="98" height="58" rx="8"/>
+                    <text x="49" y="20" class="node-no">02</text>
+                    <text x="49" y="41" data-i18n="case.2.node1">补充需求</text>
+                  </g>
+                  <g class="node" transform="translate(232 22)">
+                    <rect width="98" height="58" rx="8"/>
+                    <text x="49" y="20" class="node-no">03</text>
+                    <text x="49" y="41" data-i18n="case.2.node2">组织提示词</text>
+                  </g>
+                  <g class="node" transform="translate(232 115)">
+                    <rect width="98" height="58" rx="8"/>
+                    <text x="49" y="20" class="node-no">04</text>
+                    <text x="49" y="41" data-i18n="case.2.node3">生成初稿</text>
+                  </g>
+                  <g class="node" transform="translate(116 115)">
+                    <rect width="98" height="58" rx="8"/>
+                    <text x="49" y="20" class="node-no">05</text>
+                    <text x="49" y="41" data-i18n="case.2.node4">核对需求</text>
+                  </g>
+                  <g class="node" transform="translate(0 115)">
+                    <rect width="98" height="58" rx="8"/>
+                    <text x="49" y="20" class="node-no">06</text>
+                    <text x="49" y="41" data-i18n="case.2.node5">展示方案</text>
+                  </g>
+                  <g class="node human" transform="translate(116 212)">
+                    <rect width="98" height="58" rx="8"/>
+                    <text x="49" y="20" class="node-no">REVIEW</text>
+                    <text x="49" y="41" data-i18n="case.2.human">人工修改</text>
+                  </g>
+                </svg>
+              </div>
+            </figure>
+            <div class="story" data-reveal>
+              <h4 class="mono"><span data-i18n="context">Context / 业务问题</span></h4>
+              <p><span data-i18n="case.2.context">家装团队经常要把同一组需求写成不同材料。对外介绍要突出亮点，给业主讲方案则要解释具体选择。每次从头整理既耗时，也容易遗漏关键要求。</span></p>
+            </div>
+            <div class="story rule" data-reveal>
+              <h4 class="mono"><span data-i18n="decisions">Decisions / 产品判断</span></h4>
+              <ol class="decisions">
+                <li><strong><span data-i18n="case.2.decision0">先区分内容的用途。</span></strong><p><span data-i18n="case.2.why0">先弄清楚这次要写内容介绍，还是要向业主展示方案，再确定需要收集哪些信息。</span></p></li>
+                <li><strong><span data-i18n="case.2.decision1">把重复要求写进提示词。</span></strong><p><span data-i18n="case.2.why1">把通用的格式和语气要求写进提示词，业务同事只需补充这次的空间、风格和使用需求。</span></p></li>
+                <li><strong><span data-i18n="case.2.decision2">把修改时间计入制作成本。</span></strong><p><span data-i18n="case.2.why2">初稿出来得快，后续却要整篇重写，团队依然费时。评估时要跟到成稿可用的那一刻。</span></p></li>
+              </ol>
+            </div>
+            <div class="story rule" data-reveal>
+              <h4 class="mono"><span data-i18n="outcome">Evaluation / 建议验收指标</span></h4>
+              <dl class="outcomes">
+                <div class="panel" data-reveal>
+                  <dt><span class="mono">01 / Efficiency</span><span data-i18n="case.2.metric0">单稿制作时长</span></dt>
+                  <dd class="measure"><span data-i18n="case.2.method0">从整理需求到确认成稿，计入修改时间，按同类任务取中位数。</span></dd>
+                </div>
+                <div class="panel" data-reveal>
+                  <dt><span class="mono">02 / Fidelity</span><span data-i18n="case.2.metric1">需求符合率</span></dt>
+                  <dd class="measure"><span data-i18n="case.2.method1">复核通过的需求项数 ÷ 原始需求清单中的可核验项数。</span></dd>
+                </div>
+                <div class="panel" data-reveal>
+                  <dt><span class="mono">03 / Usability</span><span data-i18n="case.2.metric2">首稿采用率</span></dt>
+                  <dd class="measure"><span data-i18n="case.2.method2">无需修改即可采用的初稿数 ÷ 同类任务提交审核的初稿数。</span></dd>
+                </div>
+              </dl>
+            </div>
+            <div class="boundary" data-reveal>
+              <h4 class="mono"><span data-i18n="limits">Boundary / 使用边界</span></h4>
+              <p><span data-i18n="case.2.boundary">生成内容用于沟通和展示。涉及材料规格、预算或施工可行性的表述，要由业务人员对照原始需求逐项确认，再交给业主。</span></p>
+            </div>
+          </div>
+        </article>
+        <!-- TODO: 替换 08a｜独立开发方向、公开作品和仓库链接。 -->
+        <article id="independent" class="independent grid rule" aria-labelledby="case3">
+          <div data-reveal>
+            <span class="case-no" aria-hidden="true">03</span>
+            <h3 id="case3"><span data-i18n="indie.title">GitHub 独立项目</span></h3>
+            <p><span data-i18n="indie.role">独立开发者 · AI 产品经理</span></p>
+          </div>
+          <div class="case-main" data-reveal>
+            <p><span data-i18n="indie.intro">我在探索 AIGC、AI 游戏、AI 产品工作台和 Agent 评测工作台。下面两款公开工具分别用于内容创作和 Agent 质检。</span></p>
+            <a class="repo-link" href="https://github.com/xiu35909-arch/Xiu-Studio" target="_blank" rel="noopener">
+              <strong>Xiu Studio</strong>
+              <span data-i18n="indie.studio">短片与海报创作台。从文稿生成分镜，在时间线上换图、改文案、调整配音。</span>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="repo-link" href="https://github.com/xiu35909-arch/errata" target="_blank" rel="noopener">
+              <strong><span data-i18n="indie.errata">知错 · Errata</span></strong>
+              <span data-i18n="indie.eval">Agent 人工质检工具。沿会话和工具调用找到错误，保留证据，修正后再复测。</span>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- TODO: 替换 09｜技能、工具、业务与协作能力 -->
+    <section id="capabilities" class="block" aria-labelledby="cap-title">
+      <div class="wrap">
+        <div class="section-head grid" data-reveal>
+          <p class="index mono"><i class="dot"></i>04 — Capabilities</p>
+          <div>
+            <h2 id="cap-title"><span data-i18n="cap.title">产品、数据与评测。</span></h2>
+            <p class="dek"><span data-i18n="cap.dek">从一线调研、原型验证到模型评测，我在项目中用到的方法。</span></p>
+          </div>
+        </div>
+        <div class="cap-list rule">
+          <article data-reveal>
+            <h3><span class="mono">A / AI product</span><span data-i18n="cap.0">AI 产品设计</span></h3>
+            <ol class="ordered">
+              <li><span data-i18n="skill.0.0">业务场景与需求拆解</span></li>
+              <li><span data-i18n="skill.0.1">售前咨询对话设计</span></li>
+              <li><span data-i18n="skill.0.2">知识库结构设计</span></li>
+              <li><span data-i18n="skill.0.3">AIGC 提示词工作流</span></li>
+              <li><span data-i18n="skill.0.4">人工转接与拒答策略</span></li>
+              <li><span data-i18n="skill.0.5">原型设计与 Demo 验证</span></li>
+            </ol>
+          </article>
+          <article data-reveal>
+            <h3><span class="mono">B / Data &amp; evaluation</span><span data-i18n="cap.1">数据与模型评测</span></h3>
+            <ol class="ordered">
+              <li><span data-i18n="skill.1.0">Whisper 语音样本处理</span></li>
+              <li><span data-i18n="skill.1.1">SFT 问答对与负样本</span></li>
+              <li><span data-i18n="skill.1.2">LoRA 微调数据准备</span></li>
+              <li><span data-i18n="skill.1.3">RAG 排故问答评测</span></li>
+              <li><span data-i18n="skill.1.4">WER 与关键指令召回率</span></li>
+              <li><span data-i18n="skill.1.5">Agent 质检与回归验证</span></li>
+            </ol>
+          </article>
+          <article data-reveal>
+            <h3><span class="mono">C / Collaboration</span><span data-i18n="cap.2">业务与协作</span></h3>
+            <ol class="ordered">
+              <li><span data-i18n="skill.2.0">一线调研与转化分析</span></li>
+              <li><span data-i18n="skill.2.1">产品需求文档（PRD）</span></li>
+              <li><span data-i18n="skill.2.2">业务流程图与交互说明</span></li>
+              <li><span data-i18n="skill.2.3">评测集与验收标准共建</span></li>
+              <li><span data-i18n="skill.2.4">研发与业务协同</span></li>
+              <li><span data-i18n="skill.2.5">反馈分析与迭代复盘</span></li>
+            </ol>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- TODO: 替换 10｜有可公开的教育与荣誉信息时在此补充，并顺延联系区编号。 -->
+
+    <!-- TODO: 替换 11｜联系标题、公开邮箱、所在地和时区 -->
+    <section id="contact" class="section--dark block" aria-labelledby="contact-title">
+      <div class="wrap">
+        <p class="index mono"><i class="dot"></i>05 — Contact</p>
+        <div data-reveal>
+          <h2 id="contact-title" lang="en">Let's build something<br><em class="serif">worth using.</em></h2>
+          <p class="subtitle"><span data-i18n="contact.sub">想交流家装 AI、内容生成或 Agent 评测？欢迎给我发邮件。</span></p>
+        </div>
+        <div class="contact-row" data-reveal>
+          <div>
+            <a class="address" href="mailto:xiu35909@gmail.com">xiu35909@gmail.com</a>
+            <p class="mono location"><i class="dot pulse"></i><span data-i18n="status">AI 产品经理 · 独立开发者</span> · <span data-i18n="city">北京，UTC+8</span> <span id="clock"></span></p>
+          </div>
+          <div class="actions">
+            <a class="button" data-copy href="mailto:xiu35909@gmail.com"><span data-i18n="copy">复制邮箱</span> <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="text-link" href="mailto:xiu35909@gmail.com"><span data-i18n="send">发送邮件</span> <span class="arrow" aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <!-- TODO: 替换 12｜公众号主页、文章与二维码，以及公开项目与个人链接。 -->
+        <article id="wechat" class="rule" aria-labelledby="wechat-name">
+          <div>
+            <p class="mono"><span data-i18n="wechat.label">微信公众号</span></p>
+            <h3 id="wechat-name" lang="zh-CN">貅说AI</h3>
+            <p><span data-i18n="wechat.about">我在这里写 AI 产品实践、模型实测和 Agent 评测。</span></p>
+          </div>
+          <a class="wechat-qr" href="https://open.weixin.qq.com/qr/code?username=gh_43cd11f2dcec" target="_blank" rel="noopener" aria-label="放大貅说AI公众号二维码" data-i18n-attr="aria-label:wechat.zoom">
+            <svg aria-hidden="true" viewBox="0 0 41 41" width="164" height="164" shape-rendering="crispEdges">
+              <rect width="41" height="41" fill="var(--surface)"/>
+              <path fill="var(--ink)" d="M4 4h7v1h-7zM17 4h2v1h-2zM21 4h1v1h-1zM23 4h2v1h-2zM27 4h2v1h-2zM30 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM13 5h1v1h-1zM15 5h1v1h-1zM17 5h5v1h-5zM24 5h2v1h-2zM28 5h1v1h-1zM30 5h1v1h-1zM36 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM12 6h2v1h-2zM16 6h2v1h-2zM21 6h7v1h-7zM30 6h1v1h-1zM32 6h3v1h-3zM36 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM12 7h2v1h-2zM15 7h1v1h-1zM18 7h3v1h-3zM23 7h6v1h-6zM30 7h1v1h-1zM32 7h3v1h-3zM36 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM12 8h1v1h-1zM15 8h1v1h-1zM19 8h1v1h-1zM22 8h1v1h-1zM30 8h1v1h-1zM32 8h3v1h-3zM36 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM12 9h1v1h-1zM18 9h5v1h-5zM24 9h1v1h-1zM26 9h1v1h-1zM30 9h1v1h-1zM36 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h7v1h-7zM12 11h1v1h-1zM16 11h1v1h-1zM19 11h1v1h-1zM22 11h1v1h-1zM25 11h1v1h-1zM27 11h2v1h-2zM4 12h1v1h-1zM6 12h5v1h-5zM13 12h2v1h-2zM16 12h1v1h-1zM18 12h2v1h-2zM21 12h2v1h-2zM26 12h1v1h-1zM28 12h1v1h-1zM30 12h5v1h-5zM4 13h1v1h-1zM6 13h4v1h-4zM11 13h1v1h-1zM20 13h1v1h-1zM22 13h2v1h-2zM26 13h2v1h-2zM29 13h2v1h-2zM33 13h2v1h-2zM4 14h3v1h-3zM9 14h4v1h-4zM14 14h2v1h-2zM19 14h2v1h-2zM22 14h1v1h-1zM24 14h1v1h-1zM32 14h1v1h-1zM34 14h2v1h-2zM4 15h1v1h-1zM8 15h2v1h-2zM12 15h1v1h-1zM14 15h1v1h-1zM16 15h1v1h-1zM18 15h1v1h-1zM24 15h3v1h-3zM28 15h1v1h-1zM30 15h1v1h-1zM32 15h3v1h-3zM36 15h1v1h-1zM7 16h1v1h-1zM10 16h1v1h-1zM13 16h1v1h-1zM16 16h1v1h-1zM19 16h1v1h-1zM22 16h2v1h-2zM25 16h1v1h-1zM27 16h1v1h-1zM29 16h1v1h-1zM32 16h2v1h-2zM5 17h1v1h-1zM8 17h1v1h-1zM11 17h1v1h-1zM15 17h1v1h-1zM18 17h4v1h-4zM24 17h2v1h-2zM27 17h3v1h-3zM33 17h4v1h-4zM5 18h2v1h-2zM9 18h2v1h-2zM12 18h1v1h-1zM14 18h2v1h-2zM17 18h2v1h-2zM21 18h1v1h-1zM23 18h1v1h-1zM25 18h1v1h-1zM29 18h1v1h-1zM33 18h3v1h-3zM4 19h3v1h-3zM8 19h2v1h-2zM12 19h2v1h-2zM16 19h1v1h-1zM20 19h1v1h-1zM23 19h4v1h-4zM28 19h3v1h-3zM33 19h2v1h-2zM4 20h1v1h-1zM9 20h3v1h-3zM14 20h1v1h-1zM16 20h1v1h-1zM18 20h1v1h-1zM21 20h1v1h-1zM23 20h1v1h-1zM26 20h4v1h-4zM31 20h2v1h-2zM36 20h1v1h-1zM5 21h4v1h-4zM11 21h2v1h-2zM15 21h2v1h-2zM18 21h7v1h-7zM26 21h2v1h-2zM30 21h2v1h-2zM33 21h4v1h-4zM4 22h2v1h-2zM9 22h2v1h-2zM12 22h2v1h-2zM18 22h4v1h-4zM24 22h1v1h-1zM26 22h1v1h-1zM28 22h2v1h-2zM32 22h1v1h-1zM34 22h2v1h-2zM4 23h1v1h-1zM6 23h1v1h-1zM8 23h1v1h-1zM11 23h3v1h-3zM16 23h1v1h-1zM18 23h1v1h-1zM20 23h5v1h-5zM28 23h1v1h-1zM32 23h3v1h-3zM4 24h2v1h-2zM8 24h4v1h-4zM13 24h2v1h-2zM16 24h1v1h-1zM19 24h2v1h-2zM23 24h5v1h-5zM32 24h2v1h-2zM36 24h1v1h-1zM4 25h1v1h-1zM7 25h2v1h-2zM12 25h1v1h-1zM14 25h2v1h-2zM17 25h1v1h-1zM19 25h1v1h-1zM21 25h2v1h-2zM25 25h1v1h-1zM27 25h5v1h-5zM36 25h1v1h-1zM4 26h1v1h-1zM6 26h1v1h-1zM10 26h3v1h-3zM14 26h1v1h-1zM16 26h1v1h-1zM19 26h2v1h-2zM24 26h2v1h-2zM28 26h2v1h-2zM31 26h2v1h-2zM34 26h2v1h-2zM4 27h1v1h-1zM8 27h1v1h-1zM11 27h1v1h-1zM15 27h2v1h-2zM19 27h1v1h-1zM25 27h2v1h-2zM29 27h1v1h-1zM33 27h2v1h-2zM36 27h1v1h-1zM4 28h1v1h-1zM7 28h2v1h-2zM10 28h1v1h-1zM14 28h2v1h-2zM17 28h1v1h-1zM19 28h1v1h-1zM21 28h1v1h-1zM28 28h5v1h-5zM35 28h2v1h-2zM12 29h4v1h-4zM17 29h1v1h-1zM19 29h2v1h-2zM23 29h3v1h-3zM27 29h2v1h-2zM32 29h1v1h-1zM34 29h1v1h-1zM4 30h7v1h-7zM15 30h3v1h-3zM19 30h2v1h-2zM22 30h1v1h-1zM24 30h2v1h-2zM27 30h2v1h-2zM30 30h1v1h-1zM32 30h1v1h-1zM34 30h2v1h-2zM4 31h1v1h-1zM10 31h1v1h-1zM12 31h2v1h-2zM15 31h3v1h-3zM20 31h1v1h-1zM23 31h1v1h-1zM25 31h4v1h-4zM32 31h1v1h-1zM34 31h2v1h-2zM4 32h1v1h-1zM6 32h3v1h-3zM10 32h1v1h-1zM12 32h2v1h-2zM15 32h1v1h-1zM18 32h1v1h-1zM22 32h1v1h-1zM25 32h1v1h-1zM28 32h6v1h-6zM36 32h1v1h-1zM4 33h1v1h-1zM6 33h3v1h-3zM10 33h1v1h-1zM12 33h1v1h-1zM14 33h3v1h-3zM18 33h3v1h-3zM24 33h1v1h-1zM26 33h4v1h-4zM31 33h2v1h-2zM36 33h1v1h-1zM4 34h1v1h-1zM6 34h3v1h-3zM10 34h1v1h-1zM12 34h3v1h-3zM16 34h3v1h-3zM22 34h2v1h-2zM26 34h1v1h-1zM30 34h2v1h-2zM33 34h2v1h-2zM4 35h1v1h-1zM10 35h1v1h-1zM15 35h1v1h-1zM18 35h1v1h-1zM20 35h1v1h-1zM22 35h4v1h-4zM28 35h2v1h-2zM31 35h4v1h-4zM4 36h7v1h-7zM12 36h3v1h-3zM17 36h1v1h-1zM21 36h3v1h-3zM26 36h4v1h-4zM31 36h2v1h-2zM35 36h1v1h-1z"/>
+            </svg>
+            <span data-i18n="wechat.scan">扫码或长按关注</span>
+          </a>
+          <div class="work-links">
+            <a href="https://mp.weixin.qq.com/mp/profile_ext?action=home&amp;__biz=MzcwMTUzMTg1NA%3D%3D#wechat_redirect" target="_blank" rel="noopener"><span data-i18n="wechat.open">在微信内打开</span> <span class="arrow" aria-hidden="true">↗</span></a>
+            <a href="https://mp.weixin.qq.com/s/XHjW7s6lhvXTLorSNxgBlg" target="_blank" rel="noopener"><span data-i18n="wechat.article">读一篇 Agent 评测文章</span> <span class="arrow" aria-hidden="true">↗</span></a>
+            <a href="https://github.com/xiu35909-arch/My-Posts" target="_blank" rel="noopener"><span data-i18n="wechat.archive">GitHub 图文存档</span> <span class="arrow" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <div class="socials mono rule">
+          <a href="https://github.com/xiu35909-arch?tab=repositories" target="_blank" rel="noopener"><span data-i18n="repos">全部仓库</span> <span class="arrow" aria-hidden="true">↗</span></a>
+          <a href="https://github.com/xiu35909-arch/Xiu-Studio" target="_blank" rel="noopener">Xiu Studio <span class="arrow" aria-hidden="true">↗</span></a>
+          <a href="https://github.com/xiu35909-arch/errata" target="_blank" rel="noopener">Errata <span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- TODO: 替换 13｜页脚署名 -->
+  <footer class="section--dark">
+    <div class="wrap">
+      <p>© <span id="year">2026</span> <span data-i18n="name">王靖</span></p>
+      <p class="mono">Designed &amp; built by hand</p>
+      <a href="#top" class="text-link"><span data-i18n="top">回到顶部</span> <span class="arrow" aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <div class="cursor" aria-hidden="true"><span>View</span></div>
+  <div class="pointer" aria-hidden="true"></div>
+</body>
+</html>

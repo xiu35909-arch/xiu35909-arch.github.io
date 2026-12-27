@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- TODO: 替换 16｜姓名首字母 -->
+  <rect width="64" height="64" rx="12" fill="#111110"/>
+  <text x="31" y="45" text-anchor="middle" fill="#F4F2ED" font-size="34" font-family="Georgia,serif" letter-spacing="-2">WJ</text>
+  <circle cx="53" cy="13" r="4" fill="#FF4D1F"/>
+</svg>
